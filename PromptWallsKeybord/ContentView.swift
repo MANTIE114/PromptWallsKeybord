@@ -26,7 +26,7 @@ struct ContentView: View {
                 Text("1. Go to Settings > General > Keyboard")
                 Text("2. Tap Keyboards > Add New Keyboard...")
                 Text("3. Select 'PromptWallsKeybord'")
-                Text("4. (Important) Add 'pinyin_dict.json' to your Xcode Target's Build Phase > Copy Bundle Resources to enable full dictionary.")
+                Text("4. (Important) Add 'pinyin_dict.json' AND 'english_dict.json' to your Xcode Target's Build Phase > Copy Bundle Resources to enable full dictionaries.")
                     .font(.caption)
                     .foregroundStyle(.red)
             }

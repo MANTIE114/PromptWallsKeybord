@@ -144,3 +144,33 @@ struct PinyinData {
         "nihao": ["你好"]
     ]
 }
+
+// MARK: - English Data Manager
+struct EnglishData {
+    
+    // 内存缓存
+    static var words: [String] = loadDictionary()
+    
+    // 加载逻辑
+    private static func loadDictionary() -> [String] {
+        let fileNames = ["english_dict", "EnglishData"]
+        
+        for name in fileNames {
+            if let path = Bundle.main.path(forResource: name, ofType: "json") ??
+                  Bundle(for: KeyboardViewController.self).path(forResource: name, ofType: "json") {
+                
+                do {
+                    let data = try Data(contentsOf: URL(fileURLWithPath: path))
+                    let words = try JSONDecoder().decode([String].self, from: data)
+                    print("✅ Successfully loaded English dictionary from \(name).json")
+                    return words
+                } catch {
+                    print("⚠️ Failed to load/parse \(name).json: \(error)")
+                }
+            }
+        }
+        
+        // Fallback
+        return ["hello", "world", "keyboard", "english", "apple", "swift", "code"]
+    }
+}
