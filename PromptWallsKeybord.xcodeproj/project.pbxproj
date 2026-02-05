@@ -6,9 +6,48 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		39BC77BE2F34309900174739 /* PromptWallsKBShare.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 39BC77B72F34309900174739 /* PromptWallsKBShare.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		39BC77BC2F34309900174739 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 39BC779D2F342FD200174739 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 39BC77B62F34309900174739;
+			remoteInfo = PromptWallsKBShare;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		39BC77C32F34309900174739 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				39BC77BE2F34309900174739 /* PromptWallsKBShare.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
 /* Begin PBXFileReference section */
 		39BC77A52F342FD200174739 /* PromptWallsKeybord.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PromptWallsKeybord.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		39BC77B72F34309900174739 /* PromptWallsKBShare.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = PromptWallsKBShare.appex; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		39BC77BF2F34309900174739 /* Exceptions for "PromptWallsKBShare" folder in "PromptWallsKBShare" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 39BC77B62F34309900174739 /* PromptWallsKBShare */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		39BC77A72F342FD200174739 /* PromptWallsKeybord */ = {
@@ -16,10 +55,25 @@
 			path = PromptWallsKeybord;
 			sourceTree = "<group>";
 		};
+		39BC77B82F34309900174739 /* PromptWallsKBShare */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				39BC77BF2F34309900174739 /* Exceptions for "PromptWallsKBShare" folder in "PromptWallsKBShare" target */,
+			);
+			path = PromptWallsKBShare;
+			sourceTree = "<group>";
+		};
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		39BC77A22F342FD200174739 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		39BC77B42F34309900174739 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -33,6 +87,7 @@
 			isa = PBXGroup;
 			children = (
 				39BC77A72F342FD200174739 /* PromptWallsKeybord */,
+				39BC77B82F34309900174739 /* PromptWallsKBShare */,
 				39BC77A62F342FD200174739 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -41,6 +96,7 @@
 			isa = PBXGroup;
 			children = (
 				39BC77A52F342FD200174739 /* PromptWallsKeybord.app */,
+				39BC77B72F34309900174739 /* PromptWallsKBShare.appex */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -55,10 +111,12 @@
 				39BC77A12F342FD200174739 /* Sources */,
 				39BC77A22F342FD200174739 /* Frameworks */,
 				39BC77A32F342FD200174739 /* Resources */,
+				39BC77C32F34309900174739 /* Embed Foundation Extensions */,
 			);
 			buildRules = (
 			);
 			dependencies = (
+				39BC77BD2F34309900174739 /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
 				39BC77A72F342FD200174739 /* PromptWallsKeybord */,
@@ -69,6 +127,28 @@
 			productName = PromptWallsKeybord;
 			productReference = 39BC77A52F342FD200174739 /* PromptWallsKeybord.app */;
 			productType = "com.apple.product-type.application";
+		};
+		39BC77B62F34309900174739 /* PromptWallsKBShare */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 39BC77C02F34309900174739 /* Build configuration list for PBXNativeTarget "PromptWallsKBShare" */;
+			buildPhases = (
+				39BC77B32F34309900174739 /* Sources */,
+				39BC77B42F34309900174739 /* Frameworks */,
+				39BC77B52F34309900174739 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				39BC77B82F34309900174739 /* PromptWallsKBShare */,
+			);
+			name = PromptWallsKBShare;
+			packageProductDependencies = (
+			);
+			productName = PromptWallsKBShare;
+			productReference = 39BC77B72F34309900174739 /* PromptWallsKBShare.appex */;
+			productType = "com.apple.product-type.app-extension";
 		};
 /* End PBXNativeTarget section */
 
@@ -81,6 +161,9 @@
 				LastUpgradeCheck = 2620;
 				TargetAttributes = {
 					39BC77A42F342FD200174739 = {
+						CreatedOnToolsVersion = 26.2;
+					};
+					39BC77B62F34309900174739 = {
 						CreatedOnToolsVersion = 26.2;
 					};
 				};
@@ -100,12 +183,20 @@
 			projectRoot = "";
 			targets = (
 				39BC77A42F342FD200174739 /* PromptWallsKeybord */,
+				39BC77B62F34309900174739 /* PromptWallsKBShare */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
 		39BC77A32F342FD200174739 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		39BC77B52F34309900174739 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -122,7 +213,22 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		39BC77B32F34309900174739 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		39BC77BD2F34309900174739 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 39BC77B62F34309900174739 /* PromptWallsKBShare */;
+			targetProxy = 39BC77BC2F34309900174739 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
 		39BC77AE2F342FD400174739 /* Debug */ = {
@@ -310,6 +416,62 @@
 			};
 			name = Release;
 		};
+		39BC77C12F34309900174739 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 22SKM3KM3L;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = PromptWallsKBShare/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = PromptWallsKBShare;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.popsend.promptwallskb.PromptWallsKeybord.PromptWallsKBShare;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		39BC77C22F34309900174739 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 22SKM3KM3L;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = PromptWallsKBShare/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = PromptWallsKBShare;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.popsend.promptwallskb.PromptWallsKeybord.PromptWallsKBShare;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
@@ -327,6 +489,15 @@
 			buildConfigurations = (
 				39BC77B12F342FD400174739 /* Debug */,
 				39BC77B22F342FD400174739 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		39BC77C02F34309900174739 /* Build configuration list for PBXNativeTarget "PromptWallsKBShare" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				39BC77C12F34309900174739 /* Debug */,
+				39BC77C22F34309900174739 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
